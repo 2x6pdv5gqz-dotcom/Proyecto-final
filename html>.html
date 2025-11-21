@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sitio de Autos - Profesional</title>
+    <style>
+        /* Base y Tipografía */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #f0f0f5; color: #333; }
+        
+        /* Encabezado y Navegación (Menú Interactivo) */
+        header { background-color: #1a1a2e; color: white; padding: 15px 0; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.2); position: sticky; top: 0; z-index: 1000; }
+        h1 { margin: 0; font-size: 2.2em; }
+        .tagline { margin-top: 5px; font-style: italic; opacity: 0.8; }
+        
+        /* Menú */
+        nav ul { list-style: none; padding: 0; margin: 10px 0 0 0; display: flex; justify-content: center; background-color: #2a2a4a; }
+        nav ul li a { display: block; padding: 10px 20px; text-decoration: none; color: white; font-weight: 600; transition: background-color 0.3s, color 0.3s; }
+        nav ul li a:hover { background-color: #ff6b6b; color: #1a1a2e; }
+
+        /* Introducción (Contexto Histórico) */
+        #introduccion { padding: 40px 20px; max-width: 900px; margin: 20px auto; background-color: white; border-radius: 8px; box-shadow: 0 0 15px rgba(0,0,0,0.05); text-align: center; }
+        #introduccion h2 { color: #1a1a2e; border-bottom: 2px solid #ff6b6b; padding-bottom: 10px; display: inline-block; }
+        
+        /* Módulos (Banners de Auto) */
+        .modulo { 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            margin: 40px auto; 
+            max-width: 900px; 
+            background-color: white; 
+            padding: 20px; 
+            border-radius: 10px; 
+            box-shadow: 0 8px 15px rgba(0,0,0,0.15); /* Banner-like shadow */
+            text-align: center;
+        }
+        .modulo img { width: 100%; max-width: 650px; border-radius: 8px; margin-bottom: 20px; border: 4px solid #f0f0f5; object-fit: cover; }
+        
+        /* Título del Banner */
+        .modulo h2 { 
+            margin-top: 0; 
+            color: white; 
+            background-color: #ff6b6b; 
+            padding: 15px 25px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            width: 100%;
+            max-width: 650px; 
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        .modulo p { line-height: 1.6; max-width: 650px; padding: 0 10px; }
+
+        /* Pie de Página (Footer) */
+        footer { background-color: #1a1a2e; color: #ccc; text-align: center; padding: 25px 0; margin-top: 50px; font-size: 0.9em; }
+        footer a { color: #ff6b6b; text-decoration: none; font-weight: bold; }
+        footer a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bienvenido al Museo Digital del Automóvil</h1>
+        <p class="tagline">Diseñado para mostrar mi pasión y la evolución de los autos</p>
+        
+        <nav>
+            <ul>
+                <li><a href="#introduccion">Historia</a></li>
+                <li><a href="#modulo-1">Deportivo</a></li>
+                <li><a href="#modulo-2">Clásico</a></li>
+                <li><a href="#modulo-3">SUV</a></li>
+                <li><a href="#modulo-4">Eléctrico</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="introduccion">
+        <h2>Un Viaje por la Historia Automotriz</h2>
+        <p>Desde la invención del primer vehículo autopropulsado a finales del siglo XIX, el automóvil ha redefinido la movilidad humana, la industria y la cultura. Lo que comenzó como un experimento mecánico, se ha transformado en un ícono de diseño, tecnología y libertad personal.</p>
+        <p>Esta galería es un pequeño homenaje a esa fascinante evolución, mostrando cuatro pilares clave en el mundo del automóvil moderno.</p>
+    </section>
+
+    <div class="modulo" id="modulo-1">
+        <h2>Módulo 1: Auto Deportivo</h2>
+        <img src="imagenes/auto1.png" alt="Auto Deportivo de alta velocidad">
+        <p>Representa la cúspide de la ingeniería en rendimiento y aerodinámica. Estos vehículos están diseñados para la emoción pura, combinando potencia extrema con un manejo preciso en las pistas.</p>
+    </div>
+    
+    <div class="modulo" id="modulo-2">
+        <h2>Módulo 2: Auto Clásico</h2>
+        <img src="https://via.placeholder.com/650x400?text=Auto+Cl%C3%A1sico" alt="Auto Clásico, antiguo y elegante">
+        <p>Más que un medio de transporte, son cápsulas del tiempo. Los autos clásicos evocan nostalgia y aprecian el diseño atemporal y la artesanía de épocas pasadas. Un verdadero tesoro.</p>
+    </div>
+    
+    <div class="modulo" id="modulo-3">
+        <h2>Módulo 3: SUV Familiar</h2>
+        <img src="https://via.placeholder.com/650x400?text=SUV+Familiar" alt="SUV Familiar, robusto y versátil">
+        <p>El estándar de la versatilidad moderna. Ofrecen espacio, seguridad y una posición de manejo elevada, ideales para familias y aventuras urbanas o rurales con el máximo confort.</p>
+    </div>
+    
+    <div class="modulo" id="modulo-4">
+        <h2>Módulo 4: Auto Eléctrico</h2>
+        <img src="https://via.placeholder.com/650x400?text=Auto+El%C3%A9ctrico" alt="Auto Eléctrico, futurista y sostenible">
+        <p>El futuro de la movilidad. Impulsados por baterías, combinan una aceleración instantánea con cero emisiones, marcando el camino hacia un transporte más sostenible y eficiente.</p>
+    </div>
+
+    <footer>
+        <p>Derechos Reservados 2025</p>
+        <p>Sígueme: <a href="mailto:sigueme@outlook.com">sigueme@outlook.com</a></p>
+    </footer>
+
+</body>
+</html>
